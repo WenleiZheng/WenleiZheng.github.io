@@ -1,0 +1,174 @@
+.sk-illustration {
+  width: 100%;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.sk-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sk-svg .sk-sway {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: sk-sway 5s ease-in-out infinite;
+}
+
+.sk-svg .sk-arm {
+  transform-box: fill-box;
+  transform-origin: 0% 100%;
+  animation: sk-arm 3.2s ease-in-out infinite;
+}
+
+.sk-svg .sk-float,
+.sk-svg .sk-float-slow {
+  animation: sk-float 6s ease-in-out infinite;
+}
+.sk-svg .sk-float-slow {
+  animation-duration: 8s;
+}
+
+.sk-svg .sk-bar {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: sk-bar 3.2s ease-in-out infinite;
+}
+
+.sk-svg .sk-flow {
+  stroke-dasharray: 6 6;
+  animation: sk-flow 1.2s linear infinite;
+}
+
+.sk-svg .sk-draw {
+  stroke-dasharray: 600;
+  stroke-dashoffset: 600;
+  animation: sk-draw 4.5s ease-out infinite;
+}
+
+.sk-svg .sk-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sk-pulse 1.8s ease-in-out infinite;
+}
+
+.sk-svg .sk-dot {
+  animation: sk-blink 1.2s ease-in-out infinite;
+}
+
+.sk-svg .sk-spark {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sk-spark 2.6s ease-in-out infinite;
+}
+.sk-svg .sk-spark-2 {
+  animation-delay: 1.1s;
+}
+
+@keyframes sk-sway {
+  0%,
+  100% {
+    transform: rotate(-1deg);
+  }
+  50% {
+    transform: rotate(1deg);
+  }
+}
+@keyframes sk-arm {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(6deg);
+  }
+}
+@keyframes sk-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+@keyframes sk-bar {
+  0%,
+  100% {
+    transform: scaleY(0.75);
+  }
+  50% {
+    transform: scaleY(1.05);
+  }
+}
+@keyframes sk-flow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+@keyframes sk-draw {
+  0% {
+    stroke-dashoffset: 600;
+  }
+  60%,
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes sk-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.8);
+    opacity: 0.5;
+  }
+}
+@keyframes sk-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+@keyframes sk-spark {
+  0%,
+  100% {
+    transform: scale(0.6) rotate(0deg);
+    opacity: 0.4;
+  }
+  50% {
+    transform: scale(1.1) rotate(20deg);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sk-svg * {
+    animation: none !important;
+  }
+  .sk-svg .sk-draw {
+    stroke-dashoffset: 0;
+  }
+}
+
+.sk-svg .sk-tassel {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+  animation: sk-swing 3s ease-in-out infinite;
+}
+
+@keyframes sk-swing {
+  0%,
+  100% {
+    transform: rotate(-6deg);
+  }
+  50% {
+    transform: rotate(6deg);
+  }
+}
