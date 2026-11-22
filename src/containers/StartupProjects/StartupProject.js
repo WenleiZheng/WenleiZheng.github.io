@@ -28,7 +28,7 @@ export default function StartupProject() {
             art="projects"
             title={bigProjects.title}
             subtitle="Forecasting, data engineering and AI"
-            description="From marketing mix models and price forecasting to dbt models, ingestion pipelines and AI agent workflows."
+            description="From marketing mix models and price forecasting to streaming pipelines, lakehouse analytics and AI question-answering systems."
           />
 
           <div className="projects-container">

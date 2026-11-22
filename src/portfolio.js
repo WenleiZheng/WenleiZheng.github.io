@@ -283,38 +283,6 @@ const bigProjects = {
       footerLink: [{name: "Visit Unibail-Rodamco-Westfield", url: "https://www.urw.com"}]
     },
     {
-      group: "Work projects at Qonto",
-      image: require("./assets/images/projects/ingestion.svg").default,
-      projectName: "Regulatory data ingestion migration",
-      tools: ["python", "airflow", "snowflake", "notion"],
-      projectDesc:
-        "Migrated a daily regulatory-intelligence ingestion job to a new vendor API. Found that the old filter field **silently returned unrelated results with HTTP 200**, so every filter value was **verified against live data** and the pipeline was validated **end to end on a duplicated draft database** before release."
-    },
-    {
-      group: "Work projects at Qonto",
-      image: require("./assets/images/projects/compliance.svg").default,
-      projectName: "Compliance training model with a grace period (dbt)",
-      tools: ["dbt", "snowflake"],
-      projectDesc:
-        "Added a **90-day grace status** for employees returning from long leave to a dbt compliance model, with a new return-date field, **accepted-values tests** and documentation of how the new status interacts with the KPI macro."
-    },
-    {
-      group: "Work projects at Qonto",
-      image: require("./assets/images/projects/lgd.svg").default,
-      projectName: "Loss-given-default model v2 (dbt)",
-      tools: ["dbt", "snowflake"],
-      projectDesc:
-        "Reworked a **loss-given-default model** in dbt: default status from **default-episode data**, a **contagion rule**, a flat rule for overdraft and a **rule-based LGD column** without duplicated logic. Validated on **~40K exposures** with **no missing, duplicate or out-of-range values**, and replaced the old test with new ones."
-    },
-    {
-      group: "Work projects at Qonto",
-      image: require("./assets/images/projects/regfile.svg").default,
-      projectName: "Regulatory reporting file generator",
-      tools: ["python"],
-      projectDesc:
-        "Typed **Python generator for fixed-width regulatory files** in a vendor's layouts, with a **field-by-field report**, an **independent validator**, **61 automated tests** and a guard that blocks placeholder values from reaching production. Cross-checking sources caught an **expiry date that was one month off**."
-    },
-    {
       group: "AI and data engineering",
       image: require("./assets/images/projects/rag.svg").default,
       projectName: "Financial Document RAG & Q&A System (2026)",
