@@ -188,14 +188,12 @@ const workExperiences = {
       bannerColor: "#050505",
       desc: "**French fintech unicorn** · Risk & Compliance Engineering",
       descBullets: [
-        "**Data engineering:** revamped a **dbt project with 400+ models**, consolidating duplicated country-level pipelines into shared staging models, reusable macros and parameterized models.",
-        "**Orchestration:** migrated a daily **Airflow** ingestion job to a new API in a codebase of **~20 scheduled pipelines**, with redesigned DAGs and dry-run validation.",
-        "**Risk modeling:** built a loss-estimation model on **~40K loans** in dbt/Snowflake with unified default logic and automated tests.",
-        "**Backtesting:** built a reusable **Python backtesting framework** for credit models (**~43K loans, 5 European markets**) with automated accuracy, stability and drift checks and SHAP explanations.",
-        "**Regulatory reporting:** built a typed **Python generator for fixed-width files** with **60+ unit tests** and an independent field-by-field validator.",
-        "**Analytics:** delivered **SQL and Metabase dashboards** on Snowflake for cross-market data requests.",
-        "**AI agent tooling:** built **Claude Code skills** that automate the SQL delivery workflow (spec, query, verification, documentation, handoff) with **read-only safety rules, human approval checkpoints and capped fix loops**.",
-        "**AI verification:** designed a skill that checks queries against **live Snowflake data** to catch join and logic errors for non-technical teams."
+        "**Data modeling:** revamped a **400+ model dbt project** on Snowflake, consolidating duplicated country pipelines into shared staging models, reusable macros and parameterized models to improve lineage and maintainability.",
+        "**Orchestration:** migrated a daily **Airflow** ingestion job to a new API within a **~20-pipeline** codebase, redesigning the DAGs and adding **dry-run validation** that catches data issues before production release.",
+        "**AI automation:** co-engineered an **agentic Claude Code pipeline** automating ticket-to-delivery (spec, SQL, checks, PR), with **read-only Snowflake guardrails**, human-in-the-loop gates and bounded self-correction.",
+        "**Modeling and quality:** rebuilt a **loss-estimation model on ~40K loans** in dbt/Snowflake with unified default logic and automated tests, monitored in a daily **Elementary report published to AWS S3**.",
+        "**Dashboards:** shipped **Metabase dashboards** on Snowflake: one shared base query feeding six cards, a period filter and drill-down tables, with results **reconciled to system output (106 of 107 matches)**.",
+        "**Software engineering:** built a **typed Python generator** for fixed-width files from a regulatory specification: **60+ unit tests** and an independent field-by-field validator ensuring format accuracy."
       ]
     },
     {
