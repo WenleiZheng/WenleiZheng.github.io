@@ -188,12 +188,11 @@ const workExperiences = {
       bannerColor: "#050505",
       desc: "**French fintech unicorn** · Risk & Compliance Engineering",
       descBullets: [
-        "**Data modeling:** revamped a **400+ model dbt project** on Snowflake, consolidating duplicated country pipelines into shared staging models, reusable macros and parameterized models to improve lineage and maintainability.",
-        "**Orchestration:** migrated a daily **Airflow** ingestion job to a new API within a **~20-pipeline** codebase, redesigning the DAGs and adding **dry-run validation** that catches data issues before production release.",
-        "**AI automation:** co-engineered an **agentic Claude Code pipeline** automating ticket-to-delivery (spec, SQL, checks, PR), with **read-only Snowflake guardrails**, human-in-the-loop gates and bounded self-correction.",
-        "**Modeling and quality:** rebuilt a **loss-estimation model on ~40K loans** in dbt/Snowflake with unified default logic and automated tests, monitored in a daily **Elementary report published to AWS S3**.",
-        "**Dashboards:** shipped **Metabase dashboards** on Snowflake: one shared base query feeding six cards, a period filter and drill-down tables, with results **reconciled to system output (106 of 107 matches)**.",
-        "**Software engineering:** built a **typed Python generator** for fixed-width files from a regulatory specification: **60+ unit tests** and an independent field-by-field validator ensuring format accuracy."
+        "Reduced multi-country model maintenance by consolidating **400+ dbt models** on Snowflake into shared staging layers and reusable macros, so the same logic no longer needs to be maintained and run separately for each country.",
+        "Accelerated delivery of data requests by building an **agentic Claude pipeline** that automates the full ticket-to-delivery workflow (spec → SQL → quality checks → PR), with human-in-the-loop gates.",
+        "Improved reliability of loss calculations by rebuilding the **loss-estimation model on ~40K loans** with unified default logic and automated tests, now monitored daily via Elementary reports.",
+        "Delivered production **Metabase dashboards** that give Risk & Compliance teams clear, audit-ready visibility into risk activities and geographical credit exposure across markets.",
+        "Eliminated manual formatting errors in regulatory submissions by developing a **typed Python generator** for fixed-width files, backed by 60+ unit tests and an independent field-level validator."
       ]
     },
     {
@@ -204,11 +203,10 @@ const workExperiences = {
       date: "March 2025 – September 2025 · Paris",
       desc: "**Global reinsurance company**",
       descBullets: [
-        "**Data analysis:** aggregated large-scale portfolio data under **multiple economic scenarios** to support modeling and valuation.",
-        "**Clustering:** developed **segmentation models in Python**, benchmarked against the production methodology, improving segmentation efficiency.",
-        "**Anomaly detection:** applied **Decision Trees and Random Forest** for driver analysis, improving interpretability and prioritization of investigations.",
-        "**Tooling:** built automated **exception-detection tools in R Shiny** that flag material deviations against predefined thresholds, with traceable reporting.",
-        "**Model trade-offs:** evaluated **accuracy vs. computational cost** and recommended production vs. exploratory deployment."
+        "Supported large-scale actuarial valuation by analyzing and aggregating life insurance portfolio data under multiple economic scenarios, enabling more reliable downstream modeling.",
+        "Improved efficiency of portfolio segmentation for valuation analysis by developing clustering-based models in Python and benchmarking them against the existing production methodology.",
+        "Enhanced investigation prioritization by applying machine learning models (Decision Trees, Random Forest) for anomaly detection and driver analysis with stronger interpretability.",
+        "Streamlined actuarial validation and reporting by building automated exception-detection tools in R Shiny that flag material deviations based on predefined thresholds."
       ]
     },
     {
