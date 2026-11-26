@@ -248,7 +248,7 @@ const bigProjects = {
       projectName: "Schneider Electric · Polycarbonate price forecasting (Top 2)",
       tools: ["python", "jupyter"],
       projectDesc:
-        "Forecast **3/6/9-month prices** of virgin and recycled polycarbonate across **4 grades** with multi-horizon features. **Bayesian regression** reached the lowest RMSE, and the **green premium** shows when switching to recycled material pays off.",
+        "Delivered multi-horizon price forecasts for virgin and recycled polycarbonate across 4 grades, helping procurement teams quantify when switching to recycled material is cost-effective.",
       footerLink: [{name: "Visit Schneider Electric", url: "https://www.se.com"}]
     },
     {
@@ -258,7 +258,7 @@ const bigProjects = {
       projectName: "L'Oréal · Marketing mix modeling",
       tools: ["python", "jupyter"],
       projectDesc:
-        "**Marketing mix models** of media, A&P and commercial drivers: an **offline Bayesian model** and an online model with **lag and decay effects** and external controls such as seasonality.",
+        "Quantified the impact of media, A&P and commercial drivers on sales with offline Bayesian and online models that account for lag, decay and seasonality.",
       footerLink: [{name: "Visit L'Oréal", url: "https://www.loreal.com"}]
     },
     {
@@ -268,7 +268,7 @@ const bigProjects = {
       projectName: "Eleven · Customer analytics and recommendations",
       tools: ["python", "streamlit", "jupyter"],
       projectDesc:
-        "Client behavior analysis with **RFM clustering, churn and classification models**, plus **three Top-10 recommendation baselines** compared on diversity and novelty, with a Streamlit demo."
+        "Improved customer understanding and recommendation quality by combining RFM clustering, churn models and three Top-10 recommendation baselines evaluated on diversity and novelty."
     },
     {
       group: "Company data challenges · X-HEC",
@@ -277,7 +277,7 @@ const bigProjects = {
       projectName: "Unibail-Rodamco-Westfield · Retail mix optimization",
       tools: ["python", "streamlit", "jupyter"],
       projectDesc:
-        "Mall and store data model with **tenant-mix and network features**, **LightGBM models** for engagement and sales, and **scenario simulation and optimization** in a Streamlit app.",
+        "Supported mall tenant-mix decisions by modeling engagement and sales with LightGBM and building a Streamlit tool for scenario simulation and optimization.",
       footerLink: [{name: "Visit Unibail-Rodamco-Westfield", url: "https://www.urw.com"}]
     },
     {
@@ -286,7 +286,7 @@ const bigProjects = {
       projectName: "Financial Document RAG & Q&A System (2026)",
       tools: ["python"],
       projectDesc:
-        "Python question-answering system over 15+ SEC annual filings (5K+ text chunks) that retrieves relevant passages and answers financial questions with source citations (LlamaIndex, ChromaDB). Evaluated on 50+ questions with retrieval and answer-quality metrics."
+        "Enabled grounded answers over 15+ SEC filings by building a retrieval system that cites source passages, evaluated on 50+ questions for both retrieval and answer quality."
     },
     {
       group: "AI and data engineering",
@@ -294,38 +294,38 @@ const bigProjects = {
       projectName: "Distributed Data Processing Pipeline (2026)",
       tools: ["kafka", "spark", "postgresql", "airflow", "docker"],
       projectDesc:
-        "End-to-end pipeline for 100K+ simulated events with Kafka, PySpark, PostgreSQL and Airflow: streaming ingestion, distributed processing and 5+ scheduled ETL workflows in Docker for transaction analytics and monitoring."
+        "Processed 100K+ simulated events end-to-end with Kafka, PySpark and Airflow, delivering scheduled analytics workflows in Docker for transaction monitoring."
     }
   ],
   moreTitle: "More projects on GitHub",
   moreProjects: [
     {
       name: "Databricks Lakehouse E-commerce Analytics",
-      desc: "Bronze, Silver and Gold **lakehouse on real UK retail transactions** (UCI Online Retail, 2010–2011). Standardized KPI marts for **revenue, AOV, retention, country and product performance**, with **data quality checks and exception logging**.",
+      desc: "Turned real UK retail transactions into trusted KPI marts (revenue, AOV, retention, country and product performance) through a Bronze–Silver–Gold lakehouse with explicit data quality checks.",
       tags: ["databricks", "Delta Lake", "spark", "Spark SQL"],
       url: "https://github.com/WenleiZheng/databricks-lakehouse-ecommerce-analytics"
     },
     {
       name: "Solvency II AI Risk Agent",
-      desc: "Streamlit app that computes **annualized volatility and VaR 95%** from market data and uses **Gemini** to draft regulatory insights and stress-test summaries.",
+      desc: "Gave risk managers instant volatility and VaR 95% metrics plus Gemini-generated regulatory insights and stress-test summaries from market data.",
       tags: ["python", "streamlit", "plotly", "gemini"],
       url: "https://github.com/WenleiZheng/solvency2-ai-agent"
     },
     {
       name: "Climate-Driven Wheat Yield Model",
-      desc: "**Random forest** predicting wheat yield by French department and year from **growing-season climate features**: aggregates, heat and dry-day indicators, and lag features.",
+      desc: "Predicted French wheat yield by department and year from growing-season climate features, supporting earlier agricultural risk assessment.",
       tags: ["python", "sklearn", "pandas"],
       url: "https://github.com/WenleiZheng/climate-yield-model"
     },
     {
       name: "SME Banking Risk & Compliance Analytics",
-      desc: "Synthetic SME banking project: **alert pipeline, investigation queue and reusable SQL risk views**, with a static dashboard and documented alert logic for non-technical users.",
+      desc: "Helped prioritise investigation cases with a synthetic alert pipeline, reusable SQL risk views and a clear static dashboard designed for non-technical users.",
       tags: ["python", "SQL", "streamlit"],
       url: "https://github.com/WenleiZheng/sme-banking-risk-compliance-analytics"
     },
     {
       name: "AI Workflow Automation & Growth Dashboard",
-      desc: "Interactive dashboard with **World Bank API data**, base, growth and stress scenarios, **ARR sensitivity analysis** and an LLM-inspired research-to-memo workflow.",
+      desc: "Supported strategic growth decisions with scenario and ARR sensitivity analysis on World Bank data, plus an LLM-inspired research-to-memo workflow.",
       tags: ["javascript", "html", "World Bank API"],
       url: "https://github.com/WenleiZheng/AI-Workflow-Automation-Strategic-Growth-Analysis-Prototype"
     }
