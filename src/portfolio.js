@@ -300,6 +300,24 @@ const bigProjects = {
   moreTitle: "More projects on GitHub",
   moreProjects: [
     {
+      name: "Who Should Get the E-mail? Uplift Modelling",
+      desc: "Found which customers an e-mail campaign actually changes, using a **randomised experiment on 64,000 customers**: A/B test with CUPED, then S/T/X/DR uplift models scored with Qini curves. **Half the list carries about 86% of the women's e-mail effect**, but a one-line rule does as well as five models.",
+      tags: ["python", "scikit-learn", "causal inference", "A/B testing"],
+      url: "https://github.com/WenleiZheng/uplift-email-campaign"
+    },
+    {
+      name: "Industry Momentum Backtest",
+      desc: "Backtested **industry momentum on 49 US industries over 1927–2026**, with trading costs, subperiods and Fama-French attribution. **About 7.8% a year (Sharpe 0.47)**, but the alpha disappears once the momentum factor is controlled for, and costs of 20 bp cut the Sharpe to 0.35.",
+      tags: ["python", "pandas", "factor models", "backtesting"],
+      url: "https://github.com/WenleiZheng/industry-factor-backtest"
+    },
+    {
+      name: "LoRA Fine-Tuning for Financial Sentiment",
+      desc: "**LoRA fine-tuning of Qwen2.5-0.5B** on financial tweets (bearish, bullish, neutral), evaluated against zero-shot, 6-shot and TF-IDF baselines. **500 labelled examples lift macro-F1 from 0.33 to 0.82** and 2,000 reach 0.85 (TF-IDF: 0.76), with a documented learning curve and limitations.",
+      tags: ["python", "pytorch", "PEFT", "LoRA", "Hugging Face"],
+      url: "https://github.com/WenleiZheng/lora-financial-sentiment"
+    },
+    {
       name: "Databricks Lakehouse E-commerce Analytics",
       desc: "Turned real UK retail transactions into trusted KPI marts (revenue, AOV, retention, country and product performance) through a Bronze–Silver–Gold lakehouse with explicit data quality checks.",
       tags: ["databricks", "Delta Lake", "spark", "Spark SQL"],
