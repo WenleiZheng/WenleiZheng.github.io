@@ -306,6 +306,18 @@ const bigProjects = {
       url: "https://github.com/WenleiZheng/verified-sql-agent"
     },
     {
+      name: "Complete Extract",
+      desc: "Pulls every record from an awkward paginated API and **says when completeness cannot be shown**. Across 7 simulated scenarios, a usual paging loop **silently lost data in 6; this extractor in none**.",
+      tags: ["python", "REST APIs", "reconciliation", "testing"],
+      url: "https://github.com/WenleiZheng/complete-extract"
+    },
+    {
+      name: "Multi-Country Compliance in dbt",
+      desc: "Equipment inspection compliance for several countries with **one model set, where only a row of configuration differs**. Unit tests on the boundary days, source defects reported instead of dropped, on synthetic data.",
+      tags: ["dbt", "DuckDB", "SQL", "data quality"],
+      url: "https://github.com/WenleiZheng/multi-country-dbt"
+    },
+    {
       name: "Who Should Get the E-mail? Uplift Modelling",
       desc: "Found which customers an e-mail campaign actually changes, using a **randomised experiment on 64,000 customers**: A/B test with CUPED, then S/T/X/DR uplift models scored with Qini curves. **Half the list carries about 86% of the women's e-mail effect**, but a one-line rule does as well as five models.",
       tags: ["python", "scikit-learn", "causal inference", "A/B testing"],
