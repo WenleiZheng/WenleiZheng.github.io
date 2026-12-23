@@ -190,9 +190,9 @@ const workExperiences = {
       descBullets: [
         "Reduced multi-country model maintenance by consolidating **400+ dbt models** on Snowflake into shared staging layers and reusable macros, so the same logic no longer needs to be maintained and run separately for each country.",
         "Accelerated delivery of data requests by building an **agentic Claude pipeline** that automates the full ticket-to-delivery workflow (spec → SQL → quality checks → PR), with human-in-the-loop gates.",
-        "Improved reliability of loss calculations by rebuilding the **loss-estimation model on ~40K loans** with unified default logic and automated tests, now monitored daily via Elementary reports.",
+        "Built an independent dbt implementation of a **loss-estimation (LGD) model** with unified default logic and automated tests, proposed as an alternative to the version under review.",
         "Delivered production **Metabase dashboards** that give Risk & Compliance teams clear, audit-ready visibility into risk activities and geographical credit exposure across markets.",
-        "Eliminated manual formatting errors in regulatory submissions by developing a **typed Python generator** for fixed-width files, backed by 60+ unit tests and an independent field-level validator."
+        "Built a **typed Python generator** and an independent field-level validator for regulatory fixed-width test files, backed by 60+ unit tests."
       ]
     },
     {
@@ -299,6 +299,12 @@ const bigProjects = {
   ],
   moreTitle: "More projects on GitHub",
   moreProjects: [
+    {
+      name: "Verified SQL Agent",
+      desc: "A text-to-SQL agent that must **prove its query before a human approves it**: read-only sandbox, result checks and behaviour probes. In a benchmark of **22 hand-planted bugs, execution alone catches 0 and the checks catch 20**, on synthetic data.",
+      tags: ["python", "DuckDB", "LLM agents", "testing"],
+      url: "https://github.com/WenleiZheng/verified-sql-agent"
+    },
     {
       name: "Who Should Get the E-mail? Uplift Modelling",
       desc: "Found which customers an e-mail campaign actually changes, using a **randomised experiment on 64,000 customers**: A/B test with CUPED, then S/T/X/DR uplift models scored with Qini curves. **Half the list carries about 86% of the women's e-mail effect**, but a one-line rule does as well as five models.",
