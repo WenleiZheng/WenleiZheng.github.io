@@ -318,6 +318,12 @@ const bigProjects = {
       url: "https://github.com/WenleiZheng/multi-country-dbt"
     },
     {
+      name: "Loss Given Default Backtest",
+      desc: "Out-of-time backtest of loss-severity models on **1.57 million public SBA 7(a) loans**. Caught a leak: **the loan term appears to be rewritten after charge-off**. Without it, logistic regression and gradient boosting are **no more accurate overall than a segment table**, but err differently in a downturn. Not a Basel workout LGD.",
+      tags: ["python", "dbt", "DuckDB", "credit risk", "backtesting"],
+      url: "https://github.com/WenleiZheng/lgd-backtest"
+    },
+    {
       name: "Who Should Get the E-mail? Uplift Modelling",
       desc: "Found which customers an e-mail campaign actually changes, using a **randomised experiment on 64,000 customers**: A/B test with CUPED, then S/T/X/DR uplift models scored with Qini curves. **Half the list carries about 86% of the women's e-mail effect**, but a one-line rule does as well as five models.",
       tags: ["python", "scikit-learn", "causal inference", "A/B testing"],
