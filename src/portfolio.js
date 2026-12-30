@@ -300,8 +300,14 @@ const bigProjects = {
   moreTitle: "More projects on GitHub",
   moreProjects: [
     {
+      name: "Scoped Analyst",
+      desc: "A text-to-SQL agent where **PostgreSQL row-level security, not the prompt, decides who sees what**. Attack tests send SQL straight to the database, bypassing the application's checks, and fail when the generated policies are weakened. Synthetic data.",
+      tags: ["python", "PostgreSQL", "LLM agents", "security"],
+      url: "https://github.com/WenleiZheng/scoped-analyst"
+    },
+    {
       name: "Verified SQL Agent",
-      desc: "A text-to-SQL agent that must **prove its query before a human approves it**: read-only sandbox, result checks and behaviour probes. In a benchmark of **22 hand-planted bugs, execution alone catches 0 and the checks catch 20**, on synthetic data.",
+      desc: "A text-to-SQL agent that must **pass deterministic checks before a human approves its query**: read-only sandbox, result checks and behaviour probes. On **22 hand-planted bugs, execution alone catches 0 and the checks catch 20** (synthetic data, no live model run yet).",
       tags: ["python", "DuckDB", "LLM agents", "testing"],
       url: "https://github.com/WenleiZheng/verified-sql-agent"
     },
@@ -319,7 +325,7 @@ const bigProjects = {
     },
     {
       name: "Complete Extract",
-      desc: "Pulls every record from an awkward paginated API and **says when completeness cannot be shown**. Across 7 simulated scenarios, a usual paging loop **silently lost data in 6; this extractor in none**. Includes a dry run for an API version migration, orchestrated with Dagster.",
+      desc: "Pulls every record from an awkward paginated API and **says when completeness cannot be shown**. In 7 simulated scenarios, a usual paging loop **silently loses data in 6**, a sturdier one in 1, this extractor in none. Includes an API version migration dry run in Dagster.",
       tags: ["python", "REST APIs", "Dagster", "testing"],
       url: "https://github.com/WenleiZheng/complete-extract"
     },
@@ -331,57 +337,63 @@ const bigProjects = {
     },
     {
       name: "Loss Given Default Backtest",
-      desc: "Out-of-time backtest of loss-severity models on **1.57 million public SBA 7(a) loans**. Caught a leak: **the loan term appears to be rewritten after charge-off**. Without it, logistic regression and gradient boosting are **no more accurate overall than a segment table**, but err differently in a downturn. Not a Basel workout LGD.",
+      desc: "Out-of-time backtest of loss-severity models on **1.57 million public SBA 7(a) loans**. Caught a leak: **the loan term appears to be rewritten after charge-off**. Without it, the models do not clearly beat a segment table on RMSE, though they do on MAE. Not a Basel workout LGD.",
       tags: ["python", "dbt", "DuckDB", "credit risk", "backtesting"],
       url: "https://github.com/WenleiZheng/lgd-backtest"
     },
     {
+      name: "LoRA Fine-Tuning for Financial Sentiment",
+      desc: "**LoRA fine-tuning of Qwen2.5-0.5B** on financial tweets, against prompting and TF-IDF baselines. With **500 labelled examples, macro-F1 reaches 0.82**, against 0.76 for TF-IDF trained on all 9,543. Evaluated on 1,000 tweets, one seed.",
+      tags: ["python", "pytorch", "PEFT", "LoRA", "Hugging Face"],
+      url: "https://github.com/WenleiZheng/lora-financial-sentiment"
+    },
+    {
+      name: "Solar Operations MCP Server",
+      desc: "**MCP server** that lets an AI agent ask which solar site needs attention, answered by tested code instead of model arithmetic. On simulated data it **finds both injected faults and nothing on the healthy site**.",
+      tags: ["python", "MCP", "AI agents", "testing"],
+      url: "https://github.com/WenleiZheng/solar-ops-mcp"
+    },
+    {
       name: "Who Should Get the E-mail? Uplift Modelling",
-      desc: "Found which customers an e-mail campaign actually changes, using a **randomised experiment on 64,000 customers**: A/B test with CUPED, then S/T/X/DR uplift models scored with Qini curves. **Half the list carries about 86% of the women's e-mail effect**, but a one-line rule does as well as five models.",
+      desc: "A/B test with CUPED and uplift models on a **randomised experiment with 64,000 customers**. Targeting half the list keeps about **80% of the women's e-mail effect**, and **a one-line rule is as good as the best of five models**.",
       tags: ["python", "scikit-learn", "causal inference", "A/B testing"],
       url: "https://github.com/WenleiZheng/uplift-email-campaign"
     },
     {
       name: "Industry Momentum Backtest",
-      desc: "Backtested **industry momentum on 49 US industries over 1927–2026**, with trading costs, subperiods and Fama-French attribution. **About 7.8% a year (Sharpe 0.47)**, but the alpha disappears once the momentum factor is controlled for, and costs of 20 bp cut the Sharpe to 0.35.",
-      tags: ["python", "pandas", "factor models", "backtesting"],
+      desc: "**Industry momentum on 49 US industries, 1927–2026**, with costs, subperiods and factor attribution. **7.8% a year (Sharpe 0.47)** before costs, 0.22 since 2000, and the alpha is not significant once momentum is controlled for.",
+      tags: ["python", "NumPy", "factor models", "backtesting"],
       url: "https://github.com/WenleiZheng/industry-factor-backtest"
     },
     {
-      name: "LoRA Fine-Tuning for Financial Sentiment",
-      desc: "**LoRA fine-tuning of Qwen2.5-0.5B** on financial tweets (bearish, bullish, neutral), evaluated against zero-shot, 6-shot and TF-IDF baselines. **500 labelled examples lift macro-F1 from 0.33 to 0.82** and 2,000 reach 0.85 (TF-IDF: 0.76), with a documented learning curve and limitations.",
-      tags: ["python", "pytorch", "PEFT", "LoRA", "Hugging Face"],
-      url: "https://github.com/WenleiZheng/lora-financial-sentiment"
+      name: "Rough Volatility Lab",
+      desc: "Rough Bergomi pricing, Hurst estimation and volatility forecasting on **simulated data**. Shows that **measurement noise can make a smooth series look rough**, and tests forecasts against simple baselines.",
+      tags: ["python", "Monte Carlo", "time series"],
+      url: "https://github.com/WenleiZheng/rough-vol-lab"
     },
     {
       name: "Databricks Lakehouse E-commerce Analytics",
-      desc: "Turned real UK retail transactions into trusted KPI marts (revenue, AOV, retention, country and product performance) through a Bronze–Silver–Gold lakehouse with explicit data quality checks.",
-      tags: ["databricks", "Delta Lake", "spark", "Spark SQL"],
+      desc: "Bronze–Silver–Gold pipeline over 541,909 real UK retail invoice lines with PySpark and Delta Lake, where **every excluded line is accounted for**.",
+      tags: ["databricks", "Delta Lake", "spark", "data quality"],
       url: "https://github.com/WenleiZheng/databricks-lakehouse-ecommerce-analytics"
     },
     {
-      name: "Solvency II AI Risk Agent",
-      desc: "Gave risk managers instant volatility and VaR 95% metrics plus Gemini-generated regulatory insights and stress-test summaries from market data.",
-      tags: ["python", "streamlit", "plotly", "gemini"],
+      name: "Historical VaR with Backtest",
+      desc: "One-day VaR dashboard with out-of-sample backtests. For SPY the 95% VaR has about the right number of breaches, **but they cluster**, which a count-only test would miss.",
+      tags: ["python", "streamlit", "backtesting"],
       url: "https://github.com/WenleiZheng/solvency2-ai-agent"
     },
     {
-      name: "Climate-Driven Wheat Yield Model",
-      desc: "Predicted French wheat yield by department and year from growing-season climate features, supporting earlier agricultural risk assessment.",
-      tags: ["python", "sklearn", "pandas"],
+      name: "French Wheat Yield: Walk-Forward Test",
+      desc: "Do weather features beat naive baselines? On public data, **a random forest does not clearly beat each department's historical mean**.",
+      tags: ["python", "sklearn", "time series"],
       url: "https://github.com/WenleiZheng/climate-yield-model"
     },
     {
-      name: "SME Banking Risk & Compliance Analytics",
-      desc: "Helped prioritise investigation cases with a synthetic alert pipeline, reusable SQL risk views and a clear static dashboard designed for non-technical users.",
-      tags: ["python", "SQL", "streamlit"],
+      name: "SME Transaction Monitoring Rules",
+      desc: "Five SQL rules on synthetic data, each **measured for precision and recall against planted scenarios**.",
+      tags: ["python", "SQL", "SQLite"],
       url: "https://github.com/WenleiZheng/sme-banking-risk-compliance-analytics"
-    },
-    {
-      name: "AI Workflow Automation & Growth Dashboard",
-      desc: "Supported strategic growth decisions with scenario and ARR sensitivity analysis on World Bank data, plus an LLM-inspired research-to-memo workflow.",
-      tags: ["javascript", "html", "World Bank API"],
-      url: "https://github.com/WenleiZheng/AI-Workflow-Automation-Strategic-Growth-Analysis-Prototype"
     }
   ],
   display: true // Set false to hide this section, defaults to true
