@@ -306,6 +306,12 @@ const bigProjects = {
       url: "https://github.com/WenleiZheng/verified-sql-agent"
     },
     {
+      name: "Can an LLM Judge Spot Hallucinations?",
+      desc: "Audit of LLM hallucination judges against human labels on **2,700 RAG answers**. A baseline that **never reads the answer**, only its task type, **matches the best pooled AUROC (0.73)**. Raw judge rates are far off: **53–100% flagged** for GPT-4 answers where annotators flag **9%**. Small local models, one prompt.",
+      tags: ["python", "LLM evaluation", "RAG", "statistics"],
+      url: "https://github.com/WenleiZheng/judge-audit"
+    },
+    {
       name: "Subscription Status History in dbt",
       desc: "Turns duplicated and corrected status events into a history, and **reports every customer exactly once**. On synthetic data, the obvious inner-join query **misses 119 of 784 organisations**.",
       tags: ["dbt", "DuckDB", "SQL", "reconciliation"],
