@@ -306,9 +306,15 @@ const bigProjects = {
       url: "https://github.com/WenleiZheng/verified-sql-agent"
     },
     {
+      name: "Subscription Status History in dbt",
+      desc: "Turns duplicated and corrected status events into a history, and **reports every customer exactly once**. On synthetic data, the obvious inner-join query **misses 119 of 784 organisations**.",
+      tags: ["dbt", "DuckDB", "SQL", "reconciliation"],
+      url: "https://github.com/WenleiZheng/subscription-status-history"
+    },
+    {
       name: "Complete Extract",
-      desc: "Pulls every record from an awkward paginated API and **says when completeness cannot be shown**. Across 7 simulated scenarios, a usual paging loop **silently lost data in 6; this extractor in none**.",
-      tags: ["python", "REST APIs", "reconciliation", "testing"],
+      desc: "Pulls every record from an awkward paginated API and **says when completeness cannot be shown**. Across 7 simulated scenarios, a usual paging loop **silently lost data in 6; this extractor in none**. Includes a dry run for an API version migration, orchestrated with Dagster.",
+      tags: ["python", "REST APIs", "Dagster", "testing"],
       url: "https://github.com/WenleiZheng/complete-extract"
     },
     {
