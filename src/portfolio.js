@@ -283,10 +283,11 @@ const bigProjects = {
     {
       group: "AI and data engineering",
       image: require("./assets/images/projects/pipeline.svg").default,
-      projectName: "Distributed Data Processing Pipeline (2026)",
-      tools: ["kafka", "spark", "postgresql", "airflow", "docker"],
+      projectName: "Payment Event Pipeline (2026)",
+      tools: ["kafka", "spark", "airflow", "docker"],
       projectDesc:
-        "Processed 100K+ simulated events end-to-end with Kafka, PySpark and Airflow, delivering scheduled analytics workflows in Docker for transaction monitoring."
+        "Kafka, PySpark and Airflow pipeline checked against a known answer: on 206,000 synthetic messages with duplicates and bad records, killing the ingest job half-way and resuming gave zero differences. Runs on one machine.",
+      footerLink: [{name: "Code on GitHub", url: "https://github.com/WenleiZheng/payment-event-pipeline"}]
     }
   ],
   moreTitle: "More projects on GitHub",
