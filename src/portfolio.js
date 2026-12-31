@@ -300,6 +300,12 @@ const bigProjects = {
   moreTitle: "More projects on GitHub",
   moreProjects: [
     {
+      name: "Filing RAG",
+      desc: "Question answering over **84 SEC filings** with page citations, measuring each stage on FinanceBench. Narrowing to the right filing raises **recall@5 from 0.40 to 0.56**; hybrid search and reranking did not help. A local 7B model gets **17 of 35** numeric test questions right.",
+      tags: ["python", "RAG", "information retrieval", "LLM evaluation"],
+      url: "https://github.com/WenleiZheng/filing-rag"
+    },
+    {
       name: "Scoped Analyst",
       desc: "A text-to-SQL agent where **PostgreSQL row-level security, not the prompt, decides who sees what**. Attack tests send SQL straight to the database, bypassing the application's checks, and fail when the generated policies are weakened. Synthetic data.",
       tags: ["python", "PostgreSQL", "LLM agents", "security"],
