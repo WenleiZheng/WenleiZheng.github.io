@@ -98,7 +98,7 @@ const skillsSection = {
       ],
       points: [
         "Run containerized pipelines with **Docker, Kafka and PySpark**",
-        "Schedule **5+ ETL workflows** with Airflow in Docker",
+        "Orchestrate pipelines with **Airflow** in Docker",
         "Work in **Git-based, CI-checked** team codebases",
         "Document specs, decisions and handoffs in **Notion**"
       ]
