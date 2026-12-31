@@ -294,7 +294,7 @@ const bigProjects = {
   moreProjects: [
     {
       name: "Filing RAG",
-      desc: "Question answering over **84 SEC filings** with page citations, measuring each stage on FinanceBench. Narrowing to the right filing raises **recall@5 from 0.40 to 0.56**; hybrid search and reranking did not help. A local 7B model gets **17 of 35** numeric test questions right.",
+      desc: "Question answering over **84 SEC filings** with page citations, measuring each stage on FinanceBench. Narrowing to the right filing raises **recall@5 from 0.40 to 0.56**; hybrid search and reranking did not help. A local 7B model gets **14 of 35** numeric test questions right.",
       tags: ["python", "RAG", "information retrieval", "LLM evaluation"],
       url: "https://github.com/WenleiZheng/filing-rag"
     },
@@ -336,7 +336,7 @@ const bigProjects = {
     },
     {
       name: "Loss Given Default Backtest",
-      desc: "Out-of-time backtest of loss-severity models on **1.57 million public SBA 7(a) loans**. Caught a leak: **the loan term appears to be rewritten after charge-off**. Without it, the models do not clearly beat a segment table on RMSE, though they do on MAE. Not a Basel workout LGD.",
+      desc: "Out-of-time backtest of loss-severity models on **1.38 million booked SBA 7(a) loans**. Caught leaks: **three published fields appear to be rewritten after charge-off**. Without them, logistic regression and boosting are **no more accurate than a two-way segment table**. Not a Basel workout LGD.",
       tags: ["python", "dbt", "DuckDB", "credit risk", "backtesting"],
       url: "https://github.com/WenleiZheng/lgd-backtest"
     },
@@ -360,7 +360,7 @@ const bigProjects = {
     },
     {
       name: "Industry Momentum Backtest",
-      desc: "**Industry momentum on 49 US industries, 1927–2026**, with costs, subperiods and factor attribution. **7.8% a year (Sharpe 0.47)** before costs, 0.22 since 2000, and the alpha is not significant once momentum is controlled for.",
+      desc: "**Industry momentum on 49 US industries, 1927–2026**, with costs, subperiods and factor attribution. **7.8% a year (Sharpe 0.47)** before costs, 0.22 since 2000, and the 12-1 version's alpha is not significant once momentum is controlled for.",
       tags: ["python", "NumPy", "factor models", "backtesting"],
       url: "https://github.com/WenleiZheng/industry-factor-backtest"
     },
