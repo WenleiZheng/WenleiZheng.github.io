@@ -282,14 +282,6 @@ const bigProjects = {
     },
     {
       group: "AI and data engineering",
-      image: require("./assets/images/projects/rag.svg").default,
-      projectName: "Financial Document RAG & Q&A System (2026)",
-      tools: ["python"],
-      projectDesc:
-        "Enabled grounded answers over 15+ SEC filings by building a retrieval system that cites source passages, evaluated on 50+ questions for both retrieval and answer quality."
-    },
-    {
-      group: "AI and data engineering",
       image: require("./assets/images/projects/pipeline.svg").default,
       projectName: "Distributed Data Processing Pipeline (2026)",
       tools: ["kafka", "spark", "postgresql", "airflow", "docker"],
